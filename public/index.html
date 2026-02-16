@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zenbot | ZenithSteel Industries AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <div class="logo">
+                <span class="brand">ZENITH</span><span class="steel">STEEL</span>
+            </div>
+            <nav class="tabs">
+                <button class="tab-btn active" data-tab="chat">
+                    <svg viewBox="0 0 24 24" fill="none" class="tab-icon">
+                        <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2v10z" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    AI Assistant
+                </button>
+                <button class="tab-btn" data-tab="productivity">
+                    <svg viewBox="0 0 24 24" fill="none" class="tab-icon">
+                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    Sales Productivity
+                </button>
+            </nav>
+            <div class="status-badge">
+                <span class="pulse"></span>
+                Zenbot v1.1
+            </div>
+        </header>
+
+        <main id="main-content">
+            <!-- Chat Tab -->
+            <section id="chat-tab" class="tab-content active">
+                <div id="chat-container">
+                    <div class="welcome-message">
+                        <h1>How can I help you, Team Zenith?</h1>
+                        <p>Ask about product specs, pricing, or delivery timelines.</p>
+                        <div class="quick-queries">
+                            <button class="quick-btn">"What is the yield strength of Fe 550D?"</button>
+                            <button class="quick-btn">"Current price of TMT 12mm?"</button>
+                        </div>
+                    </div>
+                    <div id="chat-messages"></div>
+                </div>
+
+                <footer>
+                    <div class="input-wrapper">
+                        <input type="text" id="user-input" placeholder="Enter your query here..." autocomplete="off">
+                        <button id="send-btn">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M22 2L11 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path d="M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                    </div>
+                </footer>
+            </section>
+
+            <!-- Productivity Tab -->
+            <section id="productivity-tab" class="tab-content">
+                <div class="productivity-grid">
+                    <aside class="tool-sidebar">
+                        <h3>Specialized Agents</h3>
+                        <div class="tool-grid">
+                            <button class="tool-card active" data-tool="gmail">
+                                <span class="tool-icon">📧</span>
+                                <span class="tool-name">Gmail</span>
+                                <small>Help Me Write</small>
+                            </button>
+                            <button class="tool-card" data-tool="docs">
+                                <span class="tool-icon">📄</span>
+                                <span class="tool-name">Docs</span>
+                                <small>Summaries</small>
+                            </button>
+                            <button class="tool-card" data-tool="sheets">
+                                <span class="tool-icon">📊</span>
+                                <span class="tool-name">Sheets</span>
+                                <small>Data Insights</small>
+                            </button>
+                            <button class="tool-card" data-tool="slides">
+                                <span class="tool-icon">🖼️</span>
+                                <span class="tool-name">Slides</span>
+                                <small>Deck Drafts</small>
+                            </button>
+                            <button class="tool-card" data-tool="search">
+                                <span class="tool-icon">🔍</span>
+                                <span class="tool-name">Search</span>
+                                <small>AI Knowledge</small>
+                            </button>
+                        </div>
+                    </aside>
+
+                    <div class="work-area">
+                        <div class="input-form">
+                            <h3>Drafting Interface</h3>
+                            <textarea id="task-context"
+                                placeholder="Enter details for the AI (e.g., 'Draft a follow-up for Eastern Infra regarding 500MT of 12mm TMT...')"></textarea>
+                            <button id="generate-btn" class="action-btn">Generate Initial Draft</button>
+                        </div>
+
+                        <div id="hitl-interface" class="hidden">
+                            <div class="draft-preview-header">
+                                <h3>AI Draft Result</h3>
+                                <div id="verification-badge" class="badge">Checking...</div>
+                            </div>
+                            <div id="draft-output" class="content-preview"></div>
+
+                            <div class="hitl-controls">
+                                <div class="feedback-input">
+                                    <input type="text" id="human-feedback"
+                                        placeholder="Provide feedback for correction...">
+                                    <button id="update-btn" class="secondary-btn">Update Draft</button>
+                                </div>
+                                <button id="approve-btn" class="approve-btn">Approve & Finalize</button>
+                            </div>
+                        </div>
+
+                        <div id="final-result" class="hidden">
+                            <div class="success-banner">
+                                <span class="check-icon">✅</span>
+                                <span id="delivery-msg">Task Completed Successfully!</span>
+                            </div>
+                            <button id="new-task-btn" class="secondary-btn">Start New Task</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <div class="disclaimer">
+            Verified by LangSmith Ops. | LangGraph HITL Protection Enabled.
+        </div>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,60 @@
+                ┌───────────────────────────┐
+                │   Google Workspace Layer  │
+                │   (Sales Team Activities) │
+                └─────────────┬─────────────┘
+                              │
+                              │ Gemini Productivity Features
+                              │
+        ┌─────────────────────┼─────────────────────┐
+        │                     │                     │
+   Follow-up Emails      Sales Reports        Client Meeting Prep
+ (Gmail Help Me Write) (Sheets + Docs AI)   (Summarize Drive/Meet)
+
+        │                     │                     │
+        └───────────────┬─────┴─────┬───────────────┘
+                        │           │
+                        ▼           ▼
+                ┌───────────────────────────┐
+                │   AI Adoption Roadmap     │
+                │   (Training + Champions)  │
+                └───────────────────────────┘
+
+
+──────────────────────────────────────────────────────────────
+
+                ┌───────────────────────────┐
+                │   Custom AI Agent Layer   │
+                │        (ZenBot)           │
+                └─────────────┬─────────────┘
+                              │
+                              │ LangChain Pipeline
+                              │
+        ┌─────────────────────┼─────────────────────┐
+        │                     │                     │
+   Retrieval (Vector DB)   Prompt Construction   GPT-4o LLM Call
+   (Spec PDFs, Pricing)    (Query + Docs)        (Generates Answer)
+
+                              │
+                              ▼
+                ┌───────────────────────────┐
+                │   LangSmith Operations    │
+                │   (Tracing, Eval, Mon)    │
+                └─────────────┬─────────────┘
+                              │
+        ┌─────────────────────┼─────────────────────┐
+        │                     │                     │
+   Tracing (see steps)   Evaluation (quality)   Monitoring (latency, cost)
+
+                              │
+                              ▼
+                ┌───────────────────────────┐
+                │   Feedback & Debugging    │
+                │   (Fix retrieval, prompt) │
+                └───────────────────────────┘
+
+
+──────────────────────────────────────────────────────────────
+
+Final Flow:
+Sales Team → Gemini boosts productivity → Adoption roadmap ensures usage  
+Tech Team → ZenBot answers client queries → LangSmith ensures reliability

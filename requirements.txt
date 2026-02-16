@@ -1,0 +1,7 @@
+langsmith
+python-dotenv
+fastapi
+uvicorn
+langchain-google-genai
+langgraph
+langchain-core

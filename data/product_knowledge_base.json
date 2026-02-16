@@ -1,0 +1,56 @@
+[
+    {
+        "category": "TMT Bar",
+        "grade": "Fe 500D",
+        "size_range": "8mm-16mm",
+        "yield_strength_min": "500 N/mm2",
+        "tensile_strength_min": "565 N/mm2",
+        "standard": "IS 1786:2008"
+    },
+    {
+        "category": "TMT Bar",
+        "grade": "Fe 550D",
+        "size_range": "8mm-16mm",
+        "yield_strength_min": "565 N/mm2",
+        "tensile_strength_min": "565 N/mm2",
+        "standard": "IS 1786:2008",
+        "note": "Critical spec update: Standard requires 565 for sizes <= 16mm"
+    },
+    {
+        "category": "TMT Bar",
+        "grade": "Fe 550D",
+        "size_range": "20mm-32mm",
+        "yield_strength_min": "550 N/mm2",
+        "tensile_strength_min": "600 N/mm2",
+        "standard": "IS 1786:2008"
+    },
+    {
+        "category": "Structural Steel",
+        "grade": "IS 2062",
+        "size_range": "All",
+        "yield_strength_min": "250 N/mm2",
+        "tensile_strength_min": "410 N/mm2",
+        "standard": "IS 2062:2011"
+    },
+    {
+        "data_type": "Pricing_Feb_2026",
+        "items": [
+            {
+                "product": "TMT Fe 500 8mm",
+                "rate_inr_mt": 51500
+            },
+            {
+                "product": "TMT Fe 500 12mm",
+                "rate_inr_mt": 52500
+            },
+            {
+                "product": "TMT Fe 550D 12mm",
+                "rate_inr_mt": 54000
+            },
+            {
+                "product": "ISMB 250 I-Beam",
+                "rate_inr_mt": 58000
+            }
+        ]
+    }
+]

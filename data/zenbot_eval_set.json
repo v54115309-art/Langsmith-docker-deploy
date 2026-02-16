@@ -1,0 +1,14 @@
+[
+  {
+    "input": "What is the yield strength of Fe 550D 16mm?",
+    "expected_output": "The minimum yield strength for Fe 550D TMT bars up to 16mm is 565 N/mm² per IS 1786:2008."
+  },
+  {
+    "input": "What is the current rate for TMT 12mm?",
+    "expected_output": "The current rate for TMT Fe 500 12mm is ₹52,500 per MT (GST inclusive, delivery extra)."
+  },
+  {
+    "input": "Can you deliver 500MT to Ranchi?",
+    "expected_output": "Yes, we handle deliveries to Ranchi. For a 500MT order of TMT bars, regular delivery is 7-10 days."
+  }
+]
